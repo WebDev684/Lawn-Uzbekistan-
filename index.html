@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lawn Uzbekistan | Luxury Landscape Architecture Tashkent</title>
+    <!-- Tailwind CSS Engine -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts - Luxury Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Montserrat', sans-serif; }
+        .luxury-title { font-family: 'Cinzel', serif; }
+        html { scroll-behavior: smooth; }
+        
+        /* Glassmorphism & Gold accents for Tashkent Premium Vibe */
+        .glass-panel { background: rgba(18, 24, 38, 0.85); backdrop-filter: blur(14px); border: 1px solid rgba(212, 175, 55, 0.15); }
+        .gold-text { color: #d4af37; }
+        .gold-bg { background-color: #d4af37; }
+        .gold-border { border-color: #d4af37; }
+
+        /* Flawless Responsive Split Slider */
+        .slider-wrapper { position: relative; width: 100%; height: 500px; overflow: hidden; border-radius: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.4); border: 1px solid rgba(212,175,55,0.2); }
+        .panel-img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-size: cover; background-position: center; }
+        .slider-divider { position: absolute; top: 0; bottom: 0; width: 4px; background: #d4af37; left: 50%; cursor: ew-resize; box-shadow: 0 0 15px #d4af37; z-index: 30; }
+        .slider-handle-icon { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 50px; height: 50px; background: #0f141c; border: 2px solid #d4af37; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #d4af37; font-size: 18px; box-shadow: 0 4px 10px rgba(0,0,0,0.5); }
+    </style>
+</head>
+<body class="bg-[#0a0d14] text-gray-200 antialiased selection:bg-[#d4af37] selection:text-black">
+
+    <!-- Premium Header Navbar -->
+    <header class="fixed w-full z-50 bg-[#0a0d14]/95 backdrop-blur-md border-b border-white/5">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="flex items-center space-x-2 group">
+                <div class="w-9 h-9 bg-gradient-to-tr from-amber-500 to-emerald-600 rounded-lg flex items-center justify-center text-white shadow-lg group-hover:scale-105 transition-transform">
+                    <i class="fa-solid fa-crown text-sm"></i>
+                </div>
+                <span class="text-xl font-bold tracking-widest text-white luxury-title">LAWN <span class="gold-text font-light">UZBEKISTAN</span></span>
+            </a>
+            
+            <nav class="hidden lg:flex space-x-8 text-xs font-semibold tracking-widest uppercase text-gray-400">
+                <a href="#home" class="hover:text-[#d4af37] transition-colors">Home</a>
+                <a href="#about" class="hover:text-[#d4af37] transition-colors">Oasis Studio</a>
+                <a href="#services" class="hover:text-[#d4af37] transition-colors">Services</a>
+                <a href="#transform" class="hover:text-[#d4af37] transition-colors">Before/After</a>
+                <a href="#contact" class="hover:text-[#d4af37] transition-colors">Contact Us</a>
+            </nav>
+
+            <div class="hidden md:flex items-center space-x-4">
+                <a href="https://t.me/lawn_uzbekistan" target="_blank" class="w-9 h-9 bg-sky-500/10 text-sky-400 border border-sky-500/20 rounded-lg flex items-center justify-center text-sm hover:bg-sky-500 hover:text-white transition-all">
+                    <i class="fa-brands fa-telegram"></i>
+                </a>
+                <a href="https://youtube.com/@LAWN_UZBEKISTAN" target="_blank" class="w-9 h-9 bg-red-500/10 text-red-500 border border-red-500/20 rounded-lg flex items-center justify-center text-sm hover:bg-red-500 hover:text-white transition-all">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+                <a href="tel:+998881773000" class="bg-gradient-to-r from-amber-500 to-yellow-600 hover:from-amber-600 hover:to-yellow-700 text-slate-950 font-bold px-5 py-2 rounded-lg transition-all shadow-lg text-xs tracking-wider uppercase flex items-center gap-2">
+                    <i class="fa-solid fa-phone"></i> Call Now
+                </a>
+            </div>
+
+            <button id="mobile-menu-toggle" class="lg:hidden text-white focus:outline-none">
+                <i class="fa-solid fa-bars-staggered text-2xl"></i>
+            </button>
+        </div>
+        <!-- Mobile Dropdown Navigation -->
+        <div id="nav-dropdown" class="hidden lg:hidden bg-[#0f141c] border-t border-white/5 px-6 py-6 space-y-4 absolute w-full left-0 shadow-2xl">
+            <a href="#home" class="block text-gray-400 hover:text-white font-medium">Home</a>
+            <a href="#about" class="block text-gray-400 hover:text-white font-medium">Oasis Studio</a>
+            <a href="#services" class="block text-gray-400 hover:text-white font-medium">Services</a>
+            <a href="#transform" class="block text-gray-400 hover:text-white font-medium">Before/After</a>
+            <a href="#contact" class="block text-gray-400 hover:text-white font-medium">Contact Us</a>
+            <div class="flex gap-4 pt-2">
+                <a href="https://t.me/lawn_uzbekistan" target="_blank" class="flex-1 bg-sky-600 text-white text-center py-2 rounded-lg text-sm font-semibold"><i class="fa-brands fa-telegram mr-2"></i>Telegram</a>
+                <a href="https://youtube.com/@LAWN_UZBEKISTAN" target="_blank" class="flex-1 bg-red-600 text-white text-center py-2 rounded-lg text-sm font-semibold"><i class="fa-brands fa-youtube mr-2"></i>YouTube</a>
+            </div>
+            <a href="tel:+998881773000" class="block text-center bg-[#d4af37] text-black font-bold py-3 rounded-lg text-sm"><i class="fa-solid fa-phone mr-2"></i>+998 (88) 177-3000</a>
+        </div>
+    </header>
+
+    <!-- Hero Section (Breathtaking Luxury Estate Design) -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <!-- Fixed Luxury Tashkent Courtyard Garden Image Path -->
+            <img src="https://images.unsplash.com/photo-1558904541-efa8c3a30fc9?auto=format&fit=crop&w=1920&q=80" class="w-full h-full object-cover filter brightness-[0.25]" alt="Luxury Tashkent Estate Garden">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#0a0d14] via-transparent to-transparent"></div>
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10 text-center max-w-4xl">
+            <span class="inline-block text-xs font-bold tracking-widest text-[#d4af37] uppercase bg-amber-500/10 px-4 py-2 rounded-full border border-amber-500/20 mb-6 animate-pulse">
+                Premium Landscape Architecture • Tashkent
+            </span>
+            <h1 class="luxury-title text-4xl md:text-7xl font-bold text-white mb-6 tracking-wide leading-tight">
+                Turn Your Property Into A <span class="italic font-light text-amber-200">Royal Oasis</span>
+            </h1>
+            <p class="text-base md:text-lg text-gray-400 mb-10 max-w-2xl mx-auto font-light leading-relaxed">
+                Lawn Uzbekistan designs, engineers, and maintains high-end European lawns, automatic drip systems, and elite modern hardscapes tailored for Tashkent's climate.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="tel:+998881773000" class="w-full sm:w-auto bg-[#d4af37] hover:bg-amber-500 text-black font-bold px-8 py-4 rounded-xl transition shadow-xl text-sm tracking-widest uppercase flex items-center justify-center gap-3">
+                    <i class="fa-solid fa-phone text-lg"></i> Call +998 (88) 177-3000
+                </a>
+                <div class="flex gap-4 w-full sm:w-auto justify-center">
+                    <a href="https://t.me/lawn_uzbekistan" target="_blank" class="w-14 h-14 bg-white/5 hover:bg-sky-500/20 border border-white/10 hover:border-sky-400 text-sky-400 rounded-xl flex items-center justify-center text-xl transition-all" title="Visit Telegram Channel">
+                        <i class="fa-brands fa-telegram text-2xl"></i>
+                    </a>
+                    <a href="https://youtube.com/@LAWN_UZBEKISTAN" target="_blank" class="w-14 h-14 bg-white/5 hover:bg-red-500/20 border border-white/10 hover:border-red-500 text-red-500 rounded-xl flex items-center justify-center text-xl transition-all" title="Watch on YouTube">
+                        <i class="fa-brands fa-youtube text-2xl"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Oasis Studio (About Us Section) -->
+    <section id="about" class="py-24 relative border-t border-white/5">
+        <div class="container mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+            <div class="space-y-6">
+                <span class="text-xs font-bold tracking-widest text-[#d4af37] uppercase">Elite Garden Craftsmanship</span>
+                <h2 class="luxury-title text-3xl md:text-5xl text-white font-normal">Who Is Lawn Uzbekistan?</h2>
+                <p class="text-gray-400 font-light leading-relaxed">
+                    Based in Tashkent, <strong>Lawn Uzbekistan</strong> is the premier choice for premium residential estates and commercial properties looking for breathtaking outdoor layouts. We understand that a garden is not just grass—it’s an architectural statement of status.
+                </p>
+                <p class="text-gray-400 font-light leading-relaxed">
+                    From dealing with intense summer heat waves to winter freezes, we select elite turf varieties, install premium European smart irrigation systems, and engineer durable stone hardscapes that maintain their absolute luxury year-round.
+                </p>
+                <div class="grid grid-cols-2 gap-4 pt-4">
+                    <div class="p-4 border border-white/5 bg-white/[0.02] rounded-xl">
+                        <h4 class="font-bold text-white mb-1"><i class="fa-solid fa-microchip gold-text mr-2"></i> Smart Irrigation</h4>
+                        <p class="text-xs text-gray-500">100% automated smart water saving systems.</p>
+                    </div>
+                    <div class="p-4 border border-white/5 bg-white/[0.02] rounded-xl">
+                        <h4 class="font-bold text-white mb-1"><i class="fa-solid fa-gem gold-text mr-2"></i> Luxury Stone</h4>
+                        <p class="text-xs text-gray-500">Premium masonry, custom firepits & pavers.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="relative">
+                <img src="https://images.unsplash.com/photo-1592417817098-8f3d6eb19675?auto=format&fit=crop&w=800&q=80" class="rounded-2xl border border-white/10 shadow-2xl w-full object-cover" alt="Lawn Maintenance Layout">
+                <div class="absolute -bottom-6 -right-6 glass-panel p-6 rounded-xl shadow-xl border border-amber-500/30 hidden sm:block">
+                    <p class="text-3xl font-bold gold-text">Tashkent</p>
+                    <p class="text-xs uppercase tracking-widest text-gray-400">No.1 Luxury Service</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid Capabilities -->
+    <section id="services" class="py-24 bg-[#0d111a] border-y border-white/5">
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-xl mx-auto mb-16">
+                <span class="text-xs font-bold tracking-widest text-[#d4af37] uppercase">Our Capabilities</span>
+                <h2 class="luxury-title text-3xl md:text-4xl text-white mt-1">Tailored Landscapes</h2>
+                <p class="text-sm text-gray-400 mt-3">We provide end-to-end garden engineering so you never have to work with multiple contractors.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="p-8 border border-white/5 bg-white/[0.01] rounded-2xl hover:border-amber-500/30 transition-all group duration-300">
+                    <div class="w-12 h-12 bg-amber-500/10 text-[#d4af37] rounded-xl flex items-center justify-center text-xl mb-6 group-hover:bg-[#d4af37] group-hover:text-black transition-all">
+                        <i class="fa-solid fa-compass-drafting"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">3D Landscape Design</h3>
+                    <p class="text-sm text-gray-400 leading-relaxed">Complete modern architectural renderings of your future garden before any digging starts.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="p-8 border border-white/5 bg-white/[0.01] rounded-2xl hover:border-amber-500/30 transition-all group duration-300">
+                    <div class="w-12 h-12 bg-amber-500/10 text-[#d4af37] rounded-xl flex items-center justify-center text-xl mb-6 group-hover:bg-[#d4af37] group-hover:text-black transition-all">
+                        <i class="fa-solid fa-droplet"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Automatic Irrigation</h3>
+                    <p class="text-sm text-gray-400 leading-relaxed">High-efficiency smart timers and underground sprinkler setups configured perfectly for dry summers.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="p-8 border border-white/5 bg-white/[0.01] rounded-2xl hover:border-amber-500/30 transition-all group duration-300">
+                    <div class="w-12 h-12 bg-amber-500/10 text-[#d4af37] rounded-xl flex items-center justify-center text-xl mb-6 group-hover:bg-[#d4af37] group-hover:text-black transition-all">
+                        <i class="fa-solid fa-border-top-left"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Premium Roll-Out Sod</h3>
+                    <p class="text-sm text-gray-400 leading-relaxed">Instant deep green European grade grass lawns installed over rich nutrient-infused soil beds.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flawless Before / After Transformation Slider -->
+    <section id="transform" class="py-24 relative">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <div class="text-center mb-12">
+                <span class="text-xs font-bold tracking-widest text-[#d4af37] uppercase">Visual Excellence</span>
+                <h2 class="luxury-title text-3xl md:text-4xl text-white mt-1">The Metamorphosis</h2>
+                <p class="text-sm text-gray-400 mt-2">Slide the middle gold bar horizontally to view the raw terrain converted into a luxury garden paradise.</p>
+            </div>
+
+            <!-- Interactive Slider Core Component -->
+            <div class="slider-wrapper select-none" id="sliderContainer">
+                <!-- Before Image Panel (Dry ground/unkept yard) -->
+                <div class="panel-img" style="background-image: url('https://images.unsplash.com/photo-1507035895480-2b3156c31fc8?auto=format&fit=crop&w=1200&q=90');"></div>
+                
+                <!-- After Image Panel (Premium lush landscape design) -->
+                <div class="panel-img" id="afterPanelImage" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=90'); width: 50%;"></div>
+                
+                <!-- Custom Badges -->
+                <span class="absolute top-4 left-4 bg-black/70 backdrop-blur-sm text-[10px] font-bold text-gray-300 tracking-widest uppercase px-3 py-1.5 rounded border border-white/10 z-20">Before Transformation</span>
+                <span class="absolute top-4 right-4 bg-amber-500/90 text-[10px] font-bold text-black tracking-widest uppercase px-3 py-1.5 rounded shadow-lg z-20">Lawn Uzbekistan Finish</span>
+                
+                <!-- Slider Draggable Divider Line -->
+                <div class="slider-divider" id="sliderDividerLine">
+                    <div class="slider-handle-icon">
+                        <i class="fa-solid fa-arrows-left-right"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Contact Hub (Replaced Calculator Section) -->
+    <section id="contact-hub" class="py-20 bg-[#0d111a] border-t border-white/5 text-center">
+        <div class="container mx-auto px-6 max-w-3xl space-y-8">
+            <span class="text-xs font-bold tracking-widest text-[#d4af37] uppercase">Direct Inquiry Center</span>
+            <h2 class="luxury-title text-3xl md:text-4xl text-white">Let’s Connect Personally</h2>
+            <p class="text-sm text-gray-400 max-w-xl mx-auto">
+                Skip automated pricing systems. Speak directly with our head architectural engineers via a quick call or check our social media design footprint.
+            </p>
+            
+            <div class="grid sm:grid-cols-3 gap-6 pt-4">
+                <!-- Phone Box -->
+                <a href="tel:+998881773000" class="glass-panel p-6 rounded-2xl border border-white/5 hover:border-amber-500/40 transition-all group block">
+                    <div class="w-12 h-12 bg-amber-500/10 text-[#d4af37] rounded-xl flex items-center justify-center text-xl mx-auto mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-phone-volume"></i>
+                    </div>
+                    <h4 class="text-white font-bold mb-1 text-sm">Direct Phone</h4>
+                    <p class="gold-text font-semibold text-sm tracking-wide">+998 (88) 177-3000</p>
+                </a>
+                
+                <!-- Telegram Box -->
+                <a href="https://t.me/lawn_uzbekistan" target="_blank" class="glass-panel p-6 rounded-2xl border border-white/5 hover:border-sky-500/40 transition-all group block">
+                    <div class="w-12 h-12 bg-sky-500/10 text-sky-400 rounded-xl flex items-center justify-center text-xl mx-auto mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fa-brands fa-telegram"></i>
+                    </div>
+                    <h4 class="text-white font-bold mb-1 text-sm">Telegram Channel</h4>
+                    <p class="text-sky-400 font-semibold text-sm tracking-wide">@lawn_uzbekistan</p>
+                </a>
+
+                <!-- YouTube Box -->
+                <a href="https://youtube.com/@LAWN_UZBEKISTAN" target="_blank" class="glass-panel p-6 rounded-2xl border border-white/5 hover:border-red-500/40 transition-all group block">
+                    <div class="w-12 h-12 bg-red-500/10 text-red-500 rounded-xl flex items-center justify-center text-xl mx-auto mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fa-brands fa-youtube"></i>
+                    </div>
+                    <h4 class="text-white font-bold mb-1 text-sm">YouTube Portfolio</h4>
+                    <p class="text-red-500 font-semibold text-sm tracking-wide">@LAWN_UZBEKISTAN</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Strategic Inbound Lead Capture Form -->
+    <section id="contact" class="py-24 relative border-t border-white/5">
+        <div class="container mx-auto px-6 max-w-5xl grid lg:grid-cols-12 gap-12">
+            <div class="lg:col-span-5 space-y-6">
+                <span class="text-xs font-bold tracking-widest text-[#d4af37] uppercase">Secure Your Design Slot</span>
+                <h2 class="luxury-title text-3xl md:text-4xl text-white">Let’s craft your personal Eden.</h2>
+                <p class="text-gray-400 text-sm font-light leading-relaxed">
+                    We accept a selected number of landscape builds every season to ensure absolute premium quality control. Book an architectural review for your property in Tashkent.
+                </p>
+                
+                <div class="pt-4 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-white/5 border border-white/10 rounded-lg flex items-center justify-center text-sm gold-text">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                        </div>
+                        <div>
+                            <p class="text-[9px] text-gray-500 uppercase font-bold tracking-widest">Base Territory</p>
+                            <p class="text-sm font-bold text-white">Tashkent, Uzbekistan</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-white/5 border border-white/10 rounded-lg flex items-center justify-center text-sm gold-text">
+                            <i class="fa-solid fa-hashtag"></i>
+                        </div>
+                        <div>
+                            <p class="text-[9px] text-gray-500 uppercase font-bold tracking-widest">Primary Line</p>
+                            <a href="tel:+998881773000" class="text-sm font-bold text-white hover:underline">+998 (88) 177-3000</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Capture Lead Module Box -->
+            <div class="lg:col-span-7">
+                <div class="glass-panel p-8 rounded-2xl shadow-xl">
+                    <h3 class="text-lg font-bold text-white mb-6">Book On-Site Spatial Review</h3>
+                    <form id="uzbLeadForm" onsubmit="handleFormSubmission(event)" class="space-y-4">
+                        <div>
+                            <label class="block text-[10px] uppercase font-bold tracking-widest text-gray-400 mb-1">Your Full Name</label>
+                            <input type="text" required class="w-full bg-[#131924] border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-[#d4af37] transition" placeholder="Anvar Karimov">
+                        </div>
+                        <div>
+                            <label class="block text-[10px] uppercase font-bold tracking-widest text-gray-400 mb-1">Contact Phone Line (Telegram Enabled)</label>
+                            <input type="tel" required class="w-full bg-[#131924] border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-[#d4af37] transition" placeholder="+998 (88) 177-3000">
+                        </div>
+                        <div>
+                            <label class="block text-[10px] uppercase font-bold tracking-widest text-gray-400 mb-1">Estate Location / District</label>
+                            <input type="text" required class="w-full bg-[#131924] border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-[#d4af37] transition" placeholder="e.g. Mirabad District, Tashkent">
+                        </div>
+                        <div>
+                            <label class="block text-[10px] uppercase font-bold tracking-widest text-gray-400 mb-1">Project Objective Details</label>
+                            <textarea rows="3" required class="w-full bg-[#131924] border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-[#d4af37] transition" placeholder="Describe your yard goals..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-gradient-to-r from-amber-500 to-yellow-600 hover:from-amber-600 hover:to-yellow-700 text-black font-extrabold py-3.5 rounded-xl transition shadow-xl uppercase text-xs tracking-widest">
+                            Send Architecture Brief <i class="fa-solid fa-paper-plane ml-2"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Space -->
+    <footer class="bg-[#05070a] border-t border-white/5 py-8 text-center text-xs text-gray-500 tracking-wide">
+        <div class="container mx-auto px-6 space-y-2">
+            <p>&copy; 2026 Lawn Uzbekistan. All Masterwork Rights Reserved.</p>
+            <p class="text-gray-600">Exclusive Luxury Landscape Architects across Uzbekistan.</p>
+        </div>
+    </footer>
+
+    <!-- Interactive Script Mechanics Engine -->
+    <script>
+        // Responsive Menu Toggle Module
+        const menuBtn = document.getElementById('mobile-menu-toggle');
+        const navDropdown = document.getElementById('nav-dropdown');
+        menuBtn.addEventListener('click', () => {
+            navDropdown.classList.toggle('hidden');
+        });
+
+        // Flawless Before/After Image Panel Swipe Engine
+        const sliderContainer = document.getElementById('sliderContainer');
+        const afterPanelImage = document.getElementById('afterPanelImage');
+        const dividerLine = document.getElementById('sliderDividerLine');
+
+        function moveSliderSplit(clientX) {
+            let containerRect = sliderContainer.getBoundingClientRect();
+            let rawPercentage = ((clientX - containerRect.left) / containerRect.width) * 100;
+            
+            // Lock limits constraints
+            if(rawPercentage < 0) rawPercentage = 0;
+            if(rawPercentage > 100) rawPercentage = 100;
+
+            afterPanelImage.style.width = rawPercentage + '%';
+            dividerLine.style.left = rawPercentage + '%';
+        }
+
+        // Active Mouse Tracking
+        sliderContainer.addEventListener('mousemove', (e) => {
+            moveSliderSplit(e.clientX);
+        });
+
+        // Mobile Touch Device Tracking
+        sliderContainer.addEventListener('touchmove', (e) => {
+            if(e.touches.length > 0) {
+                moveSliderSplit(e.touches[0].clientX);
+            }
+        });
+
+        // Lead Data Alert Trigger Simulation
+        function handleFormSubmission(event) {
+            event.preventDefault();
+            alert("Rahmat! Your transformation query has been submitted. The Lawn Uzbekistan design team will reach out directly via phone or Telegram shortly.");
+            document.getElementById('uzbLeadForm').reset();
+        }
+    </script>
+</body>
+</html>
